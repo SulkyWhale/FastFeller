@@ -1,0 +1,10 @@
+name: FastFeller
+version: ${project.version}
+main: io.github.sulkywhale.fastfeller.FastFeller
+api-version: '1.21'
+author: Sulky_Whale
+folia-supported: true
+permissions:
+  fastfeller.use:
+    description: Allows players to easily chop trees
+    default: op
